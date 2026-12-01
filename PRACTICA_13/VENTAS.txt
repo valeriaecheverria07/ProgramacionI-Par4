@@ -1,0 +1,3 @@
+12345; Willy Tenorio; 1; 25
+25458; Juan Valdez; 1; 30
+75489; Micaela Chavez; 1; 10
