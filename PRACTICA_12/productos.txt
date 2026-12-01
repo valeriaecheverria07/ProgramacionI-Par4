@@ -1,0 +1,4 @@
+Manzana 1.50
+Pera 3.50
+Arroz 5.20
+Leche 8.00

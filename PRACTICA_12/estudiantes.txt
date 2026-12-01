@@ -1,0 +1,12 @@
+Nombre: Valeria Echeverria
+Edad: 19
+Promedio: 80
+
+Nombre: Sofia Valdez
+Edad: 19
+Promedio: 81
+
+Nombre: Lucas Padilla
+Edad: 19
+Promedio: 78
+
